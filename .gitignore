@@ -1,0 +1,17 @@
+# 敏感密钥配置文件（禁止上传，请参考 llm_config.example.txt）
+llm_config.txt
+
+# 编译产物与中间文件
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+
+# 运行期持久化输出文件
+new_stocks.txt
+sort_result.txt
+input.txt
+result.txt

@@ -1,0 +1,4 @@
+API_KEY=
+BASE_URL=https://api.deepseek.com/chat/completions
+MODEL=deepseek-chat
+USE_API=0
